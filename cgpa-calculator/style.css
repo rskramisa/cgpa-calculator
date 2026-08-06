@@ -1,0 +1,91 @@
+/* Container Alignments */
+html {
+    scroll-behavior: smooth;
+}
+
+.course-headers, 
+.prev-container, 
+.result-container {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.course-headers div, 
+.prev-container div, 
+.result-container div {
+    flex: 1;
+    text-align: center;
+}
+
+.beginning-text {
+    text-align: center;
+}
+
+body {
+    background-color: #CCF080 !important;
+}
+
+/* Specific styling fixes to keep rows together neatly */
+input {
+    width: 80%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.controls-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Remove Bootstrap's default blue glow when clicking inside inputs OR the dropdown */
+input.form-control:focus,
+select.form-select:focus {
+    border-color: #dee2e6 !important; /* Resets to default light grey border */
+    box-shadow: none !important;       /* Removes that bright blue glowing ring completely */
+    outline: 0 !important;
+}
+
+/* Add a clean border change ONLY when hovering over elements with a cursor */
+input.form-control:hover,
+select.form-select:hover {
+    border-color: #194122 !important; /* Darker green tint outline on hover */
+}
+
+/* Fix for button container layout alignments */
+.buttons {
+    display: flex;                
+    justify-content: center;        
+    gap: 16px;                      
+    margin: 20px 0;                
+}
+
+/* Style adjustments for social links inside paragraph text */
+p a {
+    text-decoration: none !important; /* This removes the weird underline completely */
+    display: inline-block;            /* Keeps the layout clean and prevents trailing line artifacts */
+    font-size: 1.1rem;                
+    transition: color 0.2s ease-in-out;
+}
+
+/* When hovering over the GitHub link, turn its icon blue */
+.footer-links a:hover .bi-github {
+    color: #0a66c2 !important;
+}
+
+/* When hovering over the LinkedIn link, turn its icon blue */
+.footer-links a:hover .bi-linkedin {
+    color: #0a66c2 !important;
+}
+
+.footer-links a:hover .bi-briefcase-fill {
+    color: #0a66c2 !important;
+}
+
+.closing-remarks {
+    text-align: center;
+    padding-bottom: 20px;
+}
+

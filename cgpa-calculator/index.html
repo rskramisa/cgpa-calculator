@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CGPA Calculator</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container py-5">
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-5">
+
+            <main>
+                <div class="beginning-text">
+                    <h1 class="mb-3">Welcome!</h1>
+                    <h2 class="mb-4">Let's calculate your cgpa</h2>
+                </div>
+
+                <label for="university" class="mb-3">
+                    Please choose your university:
+                </label>
+
+                <select id="university" name="university" class="form-select w-auto mb-5">
+                    <option value="NSU">NSU</option>
+                    <option value="IUB">IUB</option>
+                    <option value="AIUB">AIUB</option>
+                    <option value="BRAC">BRAC</option>
+                </select>
+
+                <section class="mb-5">
+                    <h3 class="mb-4">Previous Semester:</h3>
+
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <h4>Credits Completed</h4>
+                            <input type="number"
+                                   id="prev-credits"
+                                   class="form-control"
+                                   placeholder="example: 50">
+                        </div>
+
+                        <div class="col-md-6">
+                            <h4>Current CGPA</h4>
+                            <input type="number"
+                                   id="prev-cgpa"
+                                   class="form-control"
+                                   step="0.01"
+                                   placeholder="example: 3.1">
+                        </div>
+                    </div>
+                </section>
+
+                <section class="mb-5">
+                    <h3 class="mb-4">Current Semester:</h3>
+
+                    <div class="table-responsive">
+                        <table class="table table-borderless align-middle text-center">
+                            <thead>
+                                <tr class="fw-bold">
+                                    <th style="width: 30%;">Course Initial</th>
+                                    <th style="width: 30%;">Credits</th>
+                                    <th style="width: 30%;">Grade</th>
+                                    <th style="width: 10%;">Remove</th>
+                                </tr>
+                            </thead>
+                            <tbody id="course-container">
+                                <tr class="curr-container">
+                                    <td>
+                                        <input type="text"
+                                               class="form-control mx-auto"
+                                               placeholder="example: MAT350">
+                                    </td>
+                                    <td>
+                                        <input type="number"
+                                               class="form-control course-credits mx-auto"
+                                               placeholder="example: 3">
+                                    </td>
+                                    <td>
+                                        <input type="text"
+                                               class="form-control course-grade mx-auto"
+                                               placeholder="example: A">
+                                    </td>
+                                    <td>
+                                        <button type="button" class="btn btn-danger remove-btn">
+                                            X
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <div class="mb-5 buttons">
+                    <button type="button" class="btn btn-primary add-course-btn">
+                        + Add Course
+                    </button>
+
+                    <button type="button" class="btn btn-success calc-btn">
+                        Calculate
+                    </button>
+                </div>
+
+                <div class="row text-center">
+                    <div class="col-md-6">
+                        <h3>
+                            Credits Passed:
+                            <span id="total-credits">0</span>
+                        </h3>
+                    </div>
+
+                    <div class="col-md-6">
+                        <h3>
+                            CGPA:
+                            <span id="calculated-cgpa">0.00</span>
+                        </h3>
+                    </div>
+                </div>
+
+            </main>
+
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<footer class="footer-links">
+    <p class="text-center mt-4">
+        By Ramisa Sujana | 
+        <a href="https://github.com/rskramisa" target="_blank" class="text-dark mx-2" title="GitHub">
+            <i class="bi bi-github"></i>
+        </a> | 
+        <a href="https://www.linkedin.com/feed/" target="_blank" class="text-dark mx-2" title="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+        </a> | 
+        <a href="https://ramisasujana-git-main-ramisa-sujana-s-projects.vercel.app/" target="_blank" class="text-dark mx-2" title="Portfolio">
+            <i class="bi bi-briefcase-fill"></i>
+        </a>
+    </p>
+    <div class="closing-remarks">CGPA Calculator | Version 1.0 ~ Last updated May 2026</div>
+    
+</footer>
+
+</body>
+</html>
